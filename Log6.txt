@@ -1,0 +1,647 @@
+Zone Change: Zombie Token (428) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (422) was put into Graveyard from Battlefield.
+Zone Change: Overseer of the Damned (51) was put into Graveyard from Battlefield.
+Match Result: Caden: 1 Harry: 0 Liam: 0 Carter: 0 
+Game Outcome: Carter has lost because life total reached 0
+Game Outcome: Liam has lost because life total reached 0
+Game Outcome: Harry has lost because life total reached 0
+Game Outcome: Caden has won because all opponents have lost
+Game Outcome: Turn 20
+Player Control: Carter has restored control over themself
+Player Control: Liam has restored control over themself
+Player Control: Harry has restored control over themself
+Player Control: Caden has restored control over themself
+Life: Life: Harry 13 > -6
+Damage: Raph & Mikey, Troublemakers (103) deals 10 damage to Zombie Token (428).
+Damage: Emergent Woodwurm (158) deals 4 damage to Zombie Token (422).
+Damage: Ohran Frostfang (164) deals 2 damage to Zombie Token (417).
+Damage: Beast Whisperer (102) deals 2 damage to Zombie Token (412).
+Damage: Elvish Mystic (141) deals 1 damage to Spark Reaper (73).
+Damage: Zombie Token (424) deals 2 damage to Gisa and Geralf (100).
+Damage: Zombie Token (419) deals 2 damage to Zombie Army Token (451).
+Damage: Hellkite Charger (181) deals 5 damage to Overseer of the Damned (51).
+Damage: Zombie Token (409) deals 2 damage to Lotleth Giant (47).
+Damage: Savage Ventmaw (182) deals 4 damage to Scourge of Nel Toth (72).
+Damage: Cemetery Reaper (95) deals 3 combat damage to Harry.
+Damage: Zombie Token (454) deals 4 combat damage to Harry.
+Damage: Spark Reaper (73) deals 4 damage to Elvish Mystic (141).
+Damage: Zombie Token (444) deals 4 combat damage to Harry.
+Damage: Zombie Token (438) deals 4 combat damage to Harry.
+Damage: Zombie Token (430) deals 4 combat damage to Harry.
+Damage: Zombie Token (428) deals 4 damage to Raph & Mikey, Troublemakers (103).
+Damage: Zombie Token (422) deals 4 damage to Emergent Woodwurm (158).
+Damage: Zombie Token (417) deals 4 damage to Ohran Frostfang (164).
+Damage: Zombie Token (412) deals 4 damage to Beast Whisperer (102).
+Damage: Gisa and Geralf (100) deals 5 damage to Zombie Token (424).
+Damage: Zombie Army Token (451) deals 6 damage to Zombie Token (419).
+Damage: Overseer of the Damned (51) deals 6 damage to Hellkite Charger (181).
+Damage: Lotleth Giant (47) deals 8 damage to Zombie Token (409).
+Damage: Scourge of Nel Toth (72) deals 8 damage to Savage Ventmaw (182).
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Combat: Harry assigned Savage Ventmaw (182) to block Scourge of Nel Toth (72).
+Harry assigned Zombie Token (409) to block Lotleth Giant (47).
+Harry assigned Hellkite Charger (181) to block Overseer of the Damned (51).
+Harry assigned Zombie Token (419) to block Zombie Army Token (451).
+Harry assigned Zombie Token (424) to block Gisa and Geralf (100).
+Harry assigned Beast Whisperer (102) to block Zombie Token (412).
+Harry assigned Ohran Frostfang (164) to block Zombie Token (417).
+Harry assigned Emergent Woodwurm (158) to block Zombie Token (422).
+Harry assigned Raph & Mikey, Troublemakers (103) to block Zombie Token (428).
+Harry didn't block Zombie Token (430).
+Harry didn't block Zombie Token (438).
+Harry didn't block Zombie Token (444).
+Harry assigned Elvish Mystic (141) to block Spark Reaper (73).
+Harry didn't block Zombie Token (454).
+Harry didn't block Cemetery Reaper (95).
+Phase: Caden's Declare Blockers Step
+Combat: Caden assigned Scourge of Nel Toth (72), Lotleth Giant (47), Overseer of the Damned (51), Zombie Army Token (451), Gisa and Geralf (100), Zombie Token (412), Zombie Token (417), Zombie Token (422), Zombie Token (428), Zombie Token (430), Zombie Token (438), Zombie Token (444), Spark Reaper (73), Zombie Token (454) and Cemetery Reaper (95) to attack Harry.
+Phase: Caden's Declare Attackers Step
+Phase: Caden's Beginning of Combat Step
+Phase: Caden's Main phase, precombat
+Phase: Caden's Draw step
+Phase: Caden's Upkeep step
+Phase: Caden's Untap step
+Turn: Turn 40 (Caden)
+Phase: Harry's Cleanup step
+Phase: Harry's End step
+Resolve Stack: Elvish Mystic - Creature 1 / 1
+Resolve Stack: Whenever you cast a creature spell, draw a card. [Card: Elvish Mystic (141), Activator: Harry, SpellAbility: Elvish Mystic - Creature 1 / 1]
+Add To Stack: Harry triggered Beast Whisperer
+Add To Stack: Harry cast Elvish Mystic
+Mana: Paradise Druid (135) - {T}: Add one mana of any color.
+Resolve Stack: Backup 3 (Targeting: [[Raph & Mikey, Troublemakers (103)]]) [Zone Changer: Emergent Woodwurm (158)]
+Add To Stack: Harry triggered Emergent Woodwurm targeting [Raph & Mikey, Troublemakers (103)]
+Resolve Stack: Emergent Woodwurm - Creature 4 / 4
+Resolve Stack: Whenever you cast a creature spell, draw a card. [Card: Emergent Woodwurm (158), Activator: Harry, SpellAbility: Emergent Woodwurm - Creature 4 / 4]
+Add To Stack: Harry triggered Beast Whisperer
+Add To Stack: Harry cast Emergent Woodwurm
+Mana: Llanowar Elves (163) - {T}: Add {G}.
+Mana: Cinder Glade (160) - {T}: Add {G}.
+Mana: Rockfall Vale (130) - {T}: Add {R} or {G}.
+Mana: Temple of Abandon (125) - {T}: Add {R} or {G}.
+Mana: Forest (175) - {T}: Add {G}.
+Mana: Forest (177) - {T}: Add {G}.
+Mana: Forest (179) - {T}: Add {G}.
+Phase: Harry's Main phase, postcombat
+Phase: Harry's End of Combat Step
+Phase: Harry's Combat Damage Step
+Phase: Harry's First Strike Damage Step
+Phase: Harry's Declare Blockers Step
+Phase: Harry's Declare Attackers Step
+Phase: Harry's Beginning of Combat Step
+Resolve Stack: Savage Ventmaw - Creature 4 / 4
+Resolve Stack: Whenever you cast a creature spell, draw a card. [Card: Savage Ventmaw (182), Activator: Harry, SpellAbility: Savage Ventmaw - Creature 4 / 4]
+Add To Stack: Harry triggered Beast Whisperer
+Add To Stack: Harry cast Savage Ventmaw
+Mana: Mountain (196) - {T}: Add {R}.
+Mana: Mountain (198) - {T}: Add {R}.
+Mana: Sol Ring (120) - {T}: Add {C}{C}.
+Mana: Forest (178) - {T}: Add {G}.
+Mana: Mountain (197) - {T}: Add {R}.
+Land: Harry played Rockfall Vale (130)
+Replacement Effect: Rockfall Vale enters tapped unless you control two or more other lands.
+Phase: Harry's Main phase, precombat
+Phase: Harry's Draw step
+Phase: Harry's Upkeep step
+Phase: Harry's Untap step
+Turn: Turn 39 (Harry)
+Phase: Caden's Cleanup step
+Phase: Caden's End step
+Phase: Caden's Main phase, postcombat
+Phase: Caden's End of Combat Step
+Damage: Ohran Frostfang (164) deals 2 damage to Zombie Token (417).
+Damage: Paradise Druid (135) deals 2 damage to Zombie Token (412).
+Damage: Zombie Token (424) deals 2 damage to Spark Reaper (73).
+Damage: Zombie Token (419) deals 2 damage to Gisa and Geralf (100).
+Damage: Zombie Token (409) deals 2 damage to Lotleth Giant (47).
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Replacement Effect: Prevent all damage that would be dealt this turn by creatures your opponents control.
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Resolve Stack: Obscuring Haze (115) - Prevent all damage that would be dealt this turn by creatures your opponents control.
+Add To Stack: Harry cast Obscuring Haze
+Mana: Sol Ring (120) - {T}: Add {C}{C}.
+Mana: Forest (178) - {T}: Add {G}.
+Combat: Harry didn't block Scourge of Nel Toth (72).
+Harry assigned Zombie Token (409) to block Lotleth Giant (47).
+Harry didn't block Overseer of the Damned (51).
+Harry assigned Zombie Token (419) to block Gisa and Geralf (100).
+Harry assigned Paradise Druid (135) to block Zombie Token (412).
+Harry assigned Ohran Frostfang (164) to block Zombie Token (417).
+Harry didn't block Zombie Token (422).
+Harry didn't block Zombie Token (428).
+Harry didn't block Zombie Token (430).
+Harry didn't block Zombie Token (438).
+Harry didn't block Zombie Token (444).
+Harry assigned Zombie Token (424) to block Spark Reaper (73).
+Phase: Caden's Declare Blockers Step
+Combat: Caden assigned Scourge of Nel Toth (72), Lotleth Giant (47), Overseer of the Damned (51), Gisa and Geralf (100), Zombie Token (412), Zombie Token (417), Zombie Token (422), Zombie Token (428), Zombie Token (430), Zombie Token (438), Zombie Token (444) and Spark Reaper (73) to attack Harry.
+Phase: Caden's Declare Attackers Step
+Phase: Caden's Beginning of Combat Step
+Resolve Stack: Whenever a nontoken creature an opponent controls dies, create a tapped 2/2 black Zombie creature token. [Zone Changer: Combat Celebrant (188)]
+Add To Stack: Caden triggered Overseer of the Damned
+Zone Change: Combat Celebrant (188) was put into Graveyard from Battlefield.
+Resolve Stack: Enter the God-Eternals (44) - Enter the God-Eternals deals 4 damage to target creature. You gain life equal to the damage dealt this way. Target player mills four cards. Amass Zombies 4 (Put four +1/+1 counterson an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first.)
+Zone Change: Harry milled Mountain (195), Wandertale Mentor (174), Jeska's Will (108) and Mountain (199).
+Life: Life: Caden 21 > 25
+Damage: Enter the God-Eternals (44) deals 4 damage to Combat Celebrant (188).
+Add To Stack: Caden cast Enter the God-Eternals targeting [Combat Celebrant (188)] [Harry]
+Mana: Swamp (84) - {T}: Add {B}.
+Mana: Swamp (78) - {T}: Add {B}.
+Mana: Swamp (77) - {T}: Add {B}.
+Mana: Island (30) - {T}: Add {U}.
+Mana: Island (26) - {T}: Add {U}.
+Resolve Stack: Cemetery Reaper - Creature 2 / 2
+Add To Stack: Caden cast Cemetery Reaper
+Mana: Heraldic Banner (8) - {T}: Add one mana of the chosen color.
+Mana: Swamp (80) - {T}: Add {B}.
+Mana: Swamp (81) - {T}: Add {B}.
+Land: Caden played Swamp (84)
+Phase: Caden's Main phase, precombat
+Phase: Caden's Draw step
+Phase: Caden's Upkeep step
+Phase: Caden's Untap step
+Turn: Turn 38 (Caden)
+Phase: Harry's Cleanup step
+Phase: Harry's End step
+Resolve Stack: When Temple of Abandon enters, scry 1. [Zone Changer: Temple of Abandon (125)]
+Resolve Stack: Harry scried 1 card(s) to the bottom of the library
+Add To Stack: Harry triggered Temple of Abandon
+Land: Harry played Temple of Abandon (125)
+Replacement Effect: Temple of Abandon enters tapped.
+Phase: Harry's Main phase, postcombat
+Phase: Harry's End of Combat Step
+Resolve Stack: Whenever a creature you control deals combat damage to a player, draw a card. [Damage Source: Raph & Mikey, Troublemakers (103), Damaged: Caden, Amount: 7]
+Resolve Stack: Whenever a creature you control deals combat damage to a player, draw a card. [Damage Source: Hellkite Charger (181), Damaged: Caden, Amount: 5]
+Resolve Stack: Whenever a creature you control deals combat damage to a player, draw a card. [Damage Source: Beast Whisperer (102), Damaged: Caden, Amount: 2]
+Add To Stack: Harry triggered Ohran Frostfang
+Add To Stack: Harry triggered Ohran Frostfang
+Add To Stack: Harry triggered Ohran Frostfang
+Life: Life: Caden 35 > 21
+Damage: Beast Whisperer (102) deals 2 combat damage to Caden.
+Damage: Hellkite Charger (181) deals 5 combat damage to Caden.
+Damage: Raph & Mikey, Troublemakers (103) deals 7 combat damage to Caden.
+Phase: Harry's Combat Damage Step
+Phase: Harry's First Strike Damage Step
+Combat: Caden didn't block Raph & Mikey, Troublemakers (103).
+Caden didn't block Hellkite Charger (181).
+Caden didn't block Beast Whisperer (102).
+Phase: Harry's Declare Blockers Step
+Resolve Stack: Whenever Raph & Mikey attack, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order. [Attacker: Raph & Mikey, Troublemakers (103)]
+Resolve Stack: Whenever Hellkite Charger attacks, you may pay {5}{R}{R}. If you do, untap all attacking creatures and after this phase, there is an additional combat phase. [Attacker: Hellkite Charger (181)]
+Add To Stack: Harry triggered Hellkite Charger
+Add To Stack: Harry triggered Raph & Mikey, Troublemakers
+Combat: Harry assigned Raph & Mikey, Troublemakers (103) and Hellkite Charger (181) to attack Caden.
+Phase: Harry's Declare Attackers Step
+Phase: Harry's Beginning of Combat Step
+Resolve Stack: Paradise Druid - Creature 2 / 1
+Add To Stack: Harry cast Paradise Druid
+Mana: Llanowar Elves (163) - {T}: Add {G}.
+Mana: Cinder Glade (160) - {T}: Add {G}.
+Resolve Stack: Hellkite Charger - Creature 5 / 5
+Add To Stack: Harry cast Hellkite Charger
+Mana: Forest (175) - {T}: Add {G}.
+Mana: Forest (177) - {T}: Add {G}.
+Mana: Forest (179) - {T}: Add {G}.
+Mana: Mountain (196) - {T}: Add {R}.
+Mana: Mountain (198) - {T}: Add {R}.
+Mana: Mountain (197) - {T}: Add {R}.
+Phase: Harry's Main phase, precombat
+Phase: Harry's Draw step
+Phase: Harry's Upkeep step
+Phase: Harry's Untap step
+Turn: Turn 37 (Harry)
+Phase: Caden's Cleanup step
+Phase: Caden's End step
+Resolve Stack: Spark Reaper - Creature 2 / 3
+Add To Stack: Caden cast Spark Reaper
+Mana: Island (30) - {T}: Add {U}.
+Mana: Swamp (78) - {T}: Add {B}.
+Mana: Swamp (77) - {T}: Add {B}.
+Resolve Stack: When Gisa and Geralf enters, mill four cards. [Zone Changer: Gisa and Geralf (100)]
+Zone Change: Caden milled Deep Analysis (98), Necromantic Selection (97), Cemetery Reaper (95) and Swamp (87).
+Add To Stack: Caden triggered Gisa and Geralf
+Resolve Stack: Gisa and Geralf - Creature 4 / 4
+Add To Stack: Caden cast Gisa and Geralf
+Mana: Heraldic Banner (8) - {T}: Add one mana of the chosen color.
+Mana: Swamp (80) - {T}: Add {B}.
+Mana: Swamp (81) - {T}: Add {B}.
+Mana: Island (26) - {T}: Add {U}.
+Phase: Caden's Main phase, postcombat
+Phase: Caden's End of Combat Step
+Zone Change: Zombie Token (407) was put into Graveyard from Battlefield.
+Life: Life: Liam 16 > -11
+Damage: Killian, Decisive Mentor (302) deals 2 damage to Zombie Token (407).
+Life: Life: Liam 14 > 16
+Damage: Pegasus Token (448) deals 2 damage to Scourge of Nel Toth (72).
+Damage: Zombie Token (444) deals 3 combat damage to Liam.
+Damage: Zombie Token (438) deals 3 combat damage to Liam.
+Damage: Zombie Token (430) deals 3 combat damage to Liam.
+Damage: Zombie Token (428) deals 3 combat damage to Liam.
+Damage: Zombie Token (422) deals 3 combat damage to Liam.
+Damage: Zombie Token (417) deals 3 combat damage to Liam.
+Damage: Zombie Token (412) deals 3 combat damage to Liam.
+Damage: Zombie Token (407) deals 3 damage to Killian, Decisive Mentor (302).
+Damage: Overseer of the Damned (51) deals 6 combat damage to Liam.
+Damage: Lotleth Giant (47) deals 7 damage to Kor Spiritdancer (295).
+Damage: Scourge of Nel Toth (72) deals 7 damage to Pegasus Token (448).
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Combat: Liam assigned Pegasus Token (448) to block Scourge of Nel Toth (72).
+Liam assigned Kor Spiritdancer (295) to block Lotleth Giant (47).
+Liam didn't block Overseer of the Damned (51).
+Liam assigned Killian, Decisive Mentor (302) to block Zombie Token (407).
+Liam didn't block Zombie Token (412).
+Liam didn't block Zombie Token (417).
+Liam didn't block Zombie Token (422).
+Liam didn't block Zombie Token (428).
+Liam didn't block Zombie Token (430).
+Liam didn't block Zombie Token (438).
+Liam didn't block Zombie Token (444).
+Phase: Caden's Declare Blockers Step
+Combat: Caden assigned Scourge of Nel Toth (72), Lotleth Giant (47), Overseer of the Damned (51), Zombie Token (407), Zombie Token (412), Zombie Token (417), Zombie Token (422), Zombie Token (428), Zombie Token (430), Zombie Token (438) and Zombie Token (444) to attack Liam.
+Phase: Caden's Declare Attackers Step
+Phase: Caden's Beginning of Combat Step
+Land: Caden played Swamp (78)
+Phase: Caden's Main phase, precombat
+Phase: Caden's Draw step
+Phase: Caden's Upkeep step
+Phase: Caden's Untap step
+Turn: Turn 36 (Caden)
+Phase: Liam's Cleanup step
+Phase: Liam's End step
+Resolve Stack: Whenever an enchantment you control enters, tap up to one target creature and goad it. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.) (Targeting: [[Raph & Mikey, Troublemakers (103)]]) [Zone Changer: Land Tax (277)]
+Resolve Stack: Constellation — Whenever an enchantment you control enters, create a 2/2 white Pegasus creature token with flying. [Zone Changer: Land Tax (277)]
+Add To Stack: Liam triggered Archon of Sun's Grace
+Add To Stack: Liam triggered Killian, Decisive Mentor targeting [Raph & Mikey, Troublemakers (103)]
+Resolve Stack: Land Tax
+Add To Stack: Liam cast Land Tax
+Mana: Plains (239) - {T}: Add {W}.
+Phase: Liam's Main phase, postcombat
+Phase: Liam's End of Combat Step
+Life: Life: Harry 20 > 13
+Damage: Zombie Token (414) deals 3 combat damage to Harry.
+Life: Life: Liam 10 > 14
+Damage: Archon of Sun's Grace (215) deals 4 combat damage to Harry.
+Phase: Liam's Combat Damage Step
+Phase: Liam's First Strike Damage Step
+Combat: Harry didn't block Archon of Sun's Grace (215).
+Harry didn't block Zombie Token (414).
+Phase: Liam's Declare Blockers Step
+Resolve Stack: Whenever one or more creatures that are enchanted by an Aura you control attack, draw a card. [Number Attackers: [Archon of Sun's Grace (215), Zombie Token (414)]]
+Resolve Stack: Whenever enchanted creature attacks, you draw a card and lose 1 life. [Attacker: Archon of Sun's Grace (215)]
+Life: Life: Liam 11 > 10
+Add To Stack: Liam triggered Coercive Impetus
+Add To Stack: Liam triggered Killian, Decisive Mentor
+Combat: Liam assigned Archon of Sun's Grace (215) and Zombie Token (414) to attack Harry.
+Phase: Liam's Declare Attackers Step
+Phase: Liam's Beginning of Combat Step
+Land: Liam played Isolated Chapel (241)
+Replacement Effect: Isolated Chapel enters tapped unless you control a Plains or a Swamp.
+Phase: Liam's Main phase, precombat
+Phase: Liam's Draw step
+Phase: Liam's Upkeep step
+Phase: Liam's Untap step
+Turn: Turn 35 (Liam)
+Phase: Harry's Cleanup step
+Phase: Harry's End step
+Resolve Stack: Sol Ring
+Add To Stack: Harry cast Sol Ring
+Mana: Forest (175) - {T}: Add {G}.
+Land: Harry played Forest (175)
+Resolve Stack: Cultivate (139) - Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand, then shuffle.   
+Add To Stack: Harry cast Cultivate
+Mana: Mountain (196) - {T}: Add {R}.
+Mana: Mountain (198) - {T}: Add {R}.
+Mana: Cinder Glade (160) - {T}: Add {G}.
+Phase: Harry's Main phase, postcombat
+Phase: Harry's End of Combat Step
+Phase: Harry's Combat Damage Step
+Phase: Harry's First Strike Damage Step
+Phase: Harry's Declare Blockers Step
+Phase: Harry's Declare Attackers Step
+Phase: Harry's Beginning of Combat Step
+Phase: Harry's Main phase, precombat
+Phase: Harry's Draw step
+Phase: Harry's Upkeep step
+Phase: Harry's Untap step
+Turn: Turn 34 (Harry)
+Phase: Caden's C
+
+Match Result: Caden: 1 Harry: 0 Liam: 0 Carter: 0 
+Game Outcome: Carter has lost because life total reached 0
+Game Outcome: Liam has lost because life total reached 0
+Game Outcome: Harry has lost because life total reached 0
+Game Outcome: Caden has won because all opponents have lost
+Game Outcome: Turn 26
+Player Control: Carter has restored control over themself
+Player Control: Liam has restored control over themself
+Player Control: Harry has restored control over themself
+Player Control: Caden has restored control over themself
+Resolve Stack: Whenever enchanted creature attacks, you draw a card and lose 1 life. [Attacker: Herald of Amity (245)]
+Life: Life: Liam 1 > 0
+Resolve Stack: Whenever this creature attacks, it gets +X/+X until end of turn, where X is the number of Auras you control. [Attacker: Herald of Amity (245)]
+Add To Stack: Liam triggered Herald of Amity
+Add To Stack: Liam triggered Coercive Impetus
+Combat: Liam assigned Herald of Amity (245) to attack Caden.
+Phase: Liam's Declare Attackers Step
+Phase: Liam's Beginning of Combat Step
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Angelic Destiny (231)]
+Add To Stack: Liam triggered Ajani's Chosen
+Resolve Stack: Angelic Destiny (231) -  Attach to Hateful Eidolon (276)
+Add To Stack: Liam cast Angelic Destiny targeting [Hateful Eidolon (276)]
+Mana: Eclipsed Steppe (249) - {T}: Add {W}.
+Mana: Umbral Expanse (281) - {T}: Add {W}.
+Resolve Stack: Killian, Ink Duelist - Creature 2 / 2
+Add To Stack: Liam cast Killian, Ink Duelist
+Mana: Swamp (285) - {T}: Add {B}.
+Mana: Shineshadow Snarl (225) - {T}: Add {W} or {B}.
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Eidolon of Countless Battles (273)]
+Add To Stack: Liam triggered Ajani's Chosen
+Resolve Stack: Bestow - Eidolon of Countless Battles
+Add To Stack: Liam cast Eidolon of Countless Battles targeting [Hateful Eidolon (276)]
+Mana: Swamp (290) - {T}: Add {B}.
+Mana: Swamp (288) - {T}: Add {B}.
+Mana: Plains (232) - {T}: Add {W}.
+Mana: Plains (236) - {T}: Add {W}.
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Lotleth Giant (47)]
+Life: Life: Liam 2 > 1
+Add To Stack: Caden triggered Vela the Night-Clad
+Resolve Stack: When Chains of Custody enters, exile target nonland permanent an opponent controls until Chains of Custody leaves the battlefield. (Targeting: [[Lotleth Giant (47)]]) [Zone Changer: Chains of Custody (240)]
+Zone Change: Lotleth Giant (47) was put into Exile from Battlefield.
+Resolve Stack: When Sage's Reverie enters, draw a card for each aura you control that's attached to a creature. [Zone Changer: Sage's Reverie (242)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Eldrazi Conscription (293)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Changing Loyalty (279)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Sage's Reverie (242)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Screams from Within (292)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Chains of Custody (240)]
+Resolve Stack: Whenever an enchantment you control enters, create a 2/2 white Cat creature token. If that enchantment is an Aura, you may attach it to the token. [Zone Changer: Hateful Eidolon (276)]
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Ajani's Chosen
+Add To Stack: Liam triggered Sage's Reverie
+Add To Stack: Liam triggered Chains of Custody targeting [Lotleth Giant (47)]
+Resolve Stack: Replenish (446) - Return all enchantment cards from your graveyard to the battlefield. (Auras with nothing to enchant remain in your graveyard.)
+Add To Stack: Liam cast Replenish
+Mana: Swamp (287) - {T}: Add {B}.
+Mana: Swamp (286) - {T}: Add {B}.
+Mana: Exotic Orchard (278) - {T}: Add one mana of any color that a land an opponent controls could produce.
+Mana: Plains (233) - {T}: Add {W}.
+Land: Liam played Exotic Orchard (278)
+Phase: Liam's Main phase, precombat
+Phase: Liam's Draw step
+Phase: Liam's Upkeep step
+Phase: Liam's Untap step
+Turn: Turn 52 (Liam)
+Phase: Caden's Cleanup step
+Resolve Stack: At the beginning of your end step, if a creature died this turn, you may pay {1}{B}. If you do, create a 2/2 black Zombie creature token. [Phase: Caden]
+Mana: Dismal Backwater (9) - {T}: Add {U} or {B}.
+Mana: Jwar Isle Refuge (45) - {T}: Add {U} or {B}.
+Add To Stack: Caden triggered Liliana's Devotee
+Phase: Caden's End step
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (410)]
+Life: Life: Liam 3 > 2
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (414)]
+Life: Life: Liam 4 > 3
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (416)]
+Life: Life: Liam 5 > 4
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (419)]
+Life: Life: Liam 6 > 5
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (423)]
+Life: Life: Liam 7 > 6
+Resolve Stack: Whenever Vela the Night-Clad or another creature you control leaves the battlefield, each opponent loses 1 life. [Zone Changer: Zombie Token (427)]
+Life: Life: Liam 8 > 7
+Add To Stack: Caden triggered Vela the Night-Clad
+Add To Stack: Caden triggered Vela the Night-Clad
+Add To Stack: Caden triggered Vela the Night-Clad
+Add To Stack: Caden triggered Vela the Night-Clad
+Add To Stack: Caden triggered Vela the Night-Clad
+Add To Stack: Caden triggered Vela the Night-Clad
+Resolve Stack: Necrotic Hex (66) - Caden and Liam sacrifice six creatures. 
+Zone Change: Inkling Token (441) was put into Graveyard from Battlefield.
+Zone Change: Inkling Token (440) was put into Graveyard from Battlefield.
+Zone Change: Inkling Token (439) was put into Graveyard from Battlefield.
+Zone Change: Inkling Token (438) was put into Graveyard from Battlefield.
+Zone Change: Inkling Token (437) was put into Graveyard from Battlefield.
+Zone Change: Inkling Token (436) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (427) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (423) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (419) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (416) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (414) was put into Graveyard from Battlefield.
+Zone Change: Zombie Token (410) was put into Graveyard from Battlefield.
+Add To Stack: Caden cast Necrotic Hex
+Mana: Island (20) - {T}: Add {U}.
+Mana: Island (31) - {T}: Add {U}.
+Mana: Swamp (76) - {T}: Add {B}.
+Mana: Swamp (88) - {T}: Add {B}.
+Mana: Swamp (92) - {T}: Add {B}.
+Mana: Swamp (90) - {T}: Add {B}.
+Mana: Swamp (85) - {T}: Add {B}.
+Phase: Caden's Main phase, postcombat
+Phase: Caden's End of Combat Step
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Phase: Caden's Declare Blockers Step
+Phase: Caden's Declare Attackers Step
+Resolve Stack: At the beginning of combat on your turn, you may target player creates a 2/1 white and black Inkling creature token with flying. (Targeting: Liam) Target player draws a card and loses 1 life. (Targeting: Caden) Caden loses 1 life. [Phase: Caden]
+Life: Life: Caden 22 > 21
+Add To Stack: Caden triggered Shadrix Silverquill
+Phase: Caden's Beginning of Combat Step
+Land: Caden played Swamp (76)
+Phase: Caden's Main phase, precombat
+Phase: Caden's Draw step
+Resolve Stack: Gravespawn Sovereign (2) - Return Liliana's Devotee (46) from the graveyard to the battlefield under your control.
+Add To Stack: Caden activated Gravespawn Sovereign targeting [Liliana's Devotee (46)]
+Resolve Stack: When Gray Merchant of Asphodel enters, each opponent loses X life, where X is your devotion to black. You gain life equal to the life lost this way. [Zone Changer: Gray Merchant of Asphodel (36)]
+Life: Life: Caden 12 > 22
+Life: Life: Liam 18 > 8
+Add To Stack: Caden triggered Gray Merchant of Asphodel
+Resolve Stack: Gravespawn Sovereign (2) - Return Gray Merchant of Asphodel (36) from the graveyard to the battlefield under your control.
+Add To Stack: Caden activated Gravespawn Sovereign targeting [Gray Merchant of Asphodel (36)]
+Phase: Caden's Upkeep step
+Phase: Caden's Untap step
+Turn: Turn 51 (Caden)
+Phase: Liam's Cleanup step
+Resolve Stack: At the beginning of your end step, each opponent loses X life and you gain X life, where X is the number of Auras you control. [Phase: Liam]
+Life: Life: Liam 12 > 18
+Life: Life: Caden 18 > 12
+Add To Stack: Liam triggered Eriette of the Charmed Apple
+Phase: Liam's End step
+Resolve Stack: Ajani's Chosen - Creature 3 / 3
+Add To Stack: Liam cast Ajani's Chosen
+Mana: Umbral Expanse (281) - {T}: Add {B}.
+Mana: Swamp (289) - {T}: Add {B}.
+Mana: Shineshadow Snarl (225) - {T}: Add {W} or {B}.
+Mana: Plains (232) - {T}: Add {W}.
+Phase: Liam's Main phase, postcombat
+Phase: Liam's End of Combat Step
+Life: Life: Caden 27 > 18
+Damage: Shadrix Silverquill (253) deals 2 damage to Tomik, Wielder of Law (252).
+Damage: Tomik, Wielder of Law (252) deals 3 damage to Shadrix Silverquill (253).
+Damage: Herald of Amity (245) deals 9 combat damage to Caden.
+Phase: Liam's Combat Damage Step
+Damage: Shadrix Silverquill (253) deals 2 damage to Tomik, Wielder of Law (252).
+Phase: Liam's First Strike Damage Step
+Combat: Caden didn't block Herald of Amity (245).
+Caden assigned Shadrix Silverquill (253) to block Tomik, Wielder of Law (252).
+Phase: Liam's Declare Blockers Step
+Resolve Stack: Whenever you attack with two or more creatures, this creature becomes prepared. (While it’s prepared, you may cast a copy of its spell. Doing so unprepares it.) [Number Attackers: [Herald of Amity (245), Tomik, Wielder of Law (252)]]
+Resolve Stack: Whenever enchanted creature attacks, reveal cards from the top of your library until you reveal an Aura card. You may put that card onto the battlefield. If you don't, put it into your hand. Put the rest on the bottom of your library in a random order. [Attacker: Tomik, Wielder of Law (252)]
+Resolve Stack: Whenever enchanted creature attacks, you draw a card and lose 1 life. [Attacker: Herald of Amity (245)]
+Life: Life: Liam 13 > 12
+Resolve Stack: Whenever this creature attacks, it gets +X/+X until end of turn, where X is the number of Auras you control. [Attacker: Herald of Amity (245)]
+Add To Stack: Liam triggered Herald of Amity
+Add To Stack: Liam triggered Coercive Impetus
+Add To Stack: Liam triggered Songbirds' Blessing
+Add To Stack: Liam triggered Eiganjo Dynastorian
+Combat: Liam assigned Herald of Amity (245) and Tomik, Wielder of Law (252) to attack Caden.
+Phase: Liam's Declare Attackers Step
+Phase: Liam's Beginning of Combat Step
+Resolve Stack: Sentinel's Eyes (229) -  Attach to Eriette of the Charmed Apple (259) (Escaped)
+Add To Stack: Liam cast Sentinel's Eyes targeting [Eriette of the Charmed Apple (259)]
+Mana: Plains (236) - {T}: Add {W}.
+Resolve Stack: When Animate Dead enters, if it's on the battlefield, it loses "enchant creature card in a graveyard" and gains "enchant creature put onto the battlefield with Animate Dead." Return enchanted creature card to the battlefield under your control and attach Animate Dead to it. When Animate Dead leaves the battlefield, that creature's controller sacrifices it. [Zone Changer: Animate Dead (204)]
+Add To Stack: Liam triggered Animate Dead
+Resolve Stack: Animate Dead (204) -  Attach to Eiganjo Dynastorian (205)
+Add To Stack: Liam cast Animate Dead targeting [Eiganjo Dynastorian (205)]
+Mana: Swamp (285) - {T}: Add {B}.
+Mana: Swamp (290) - {T}: Add {B}.
+Resolve Stack: Songbirds' Blessing (211) -  Attach to Tomik, Wielder of Law (252)
+Add To Stack: Liam cast Songbirds' Blessing targeting [Tomik, Wielder of Law (252)]
+Mana: Swamp (288) - {T}: Add {B}.
+Mana: Swamp (287) - {T}: Add {B}.
+Mana: Swamp (286) - {T}: Add {B}.
+Mana: Plains (233) - {T}: Add {W}.
+Land: Liam played Swamp (289)
+Phase: Liam's Main phase, precombat
+Phase: Liam's Draw step
+Phase: Liam's Upkeep step
+Phase: Liam's Untap step
+Turn: Turn 50 (Liam)
+Phase: Caden's Cleanup step
+Phase: Caden's End step
+Phase: Caden's Main phase, postcombat
+Phase: Caden's End of Combat Step
+Damage: Tomik, Wielder of Law (252) deals 3 damage to Vela the Night-Clad (48).
+Damage: Eriette of the Charmed Apple (259) deals 3 damage to Doomwake Giant (226).
+Damage: Doomwake Giant (226) deals 4 damage to Eriette of the Charmed Apple (259).
+Damage: Vela the Night-Clad (48) deals 4 damage to Tomik, Wielder of Law (252).
+Replacement Effect: Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.
+Replacement Effect: Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Resolve Stack: Inkshield (210) - Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.
+Add To Stack: Liam cast Inkshield
+Mana: Swamp (290) - {T}: Add {B}.
+Mana: Swamp (288) - {T}: Add {B}.
+Mana: Swamp (287) - {T}: Add {B}.
+Mana: Swamp (286) - {T}: Add {B}.
+Mana: Plains (233) - {T}: Add {W}.
+Combat: Liam didn't block Lotleth Giant (47).
+Liam didn't block Overseer of the Damned (51).
+Liam assigned Tomik, Wielder of Law (252) to block Vela the Night-Clad (48).
+Liam assigned Eriette of the Charmed Apple (259) to block Doomwake Giant (226).
+Phase: Caden's Declare Blockers Step
+Resolve Stack: Whenever an opponent attacks with creatures, if two or more of those creatures are attacking you and/or planeswalkers you control, that opponent loses 3 life and you draw a card. [Number Attackers: [Lotleth Giant (47), Overseer of the Damned (51), Vela the Night-Clad (48), Doomwake Giant (226)]]
+Life: Life: Caden 30 > 27
+Add To Stack: Liam triggered Tomik, Wielder of Law
+Combat: Caden assigned Lotleth Giant (47), Overseer of the Damned (51), Vela the Night-Clad (48) and Doomwake Giant (226) to attack Liam.
+Mana: Dismal Backwater (9) - {T}: Add {U} or {B}.
+Mana: Jwar Isle Refuge (45) - {T}: Add {U} or {B}.
+Mana: Island (20) - {T}: Add {U}.
+Mana: Island (31) - {T}: Add {U}.
+Mana: Swamp (88) - {T}: Add {B}.
+Mana: Swamp (92) - {T}: Add {B}.
+Mana: Swamp (90) - {T}: Add {B}.
+Mana: Swamp (85) - {T}: Add {B}.
+Phase: Caden's Declare Attackers Step
+Resolve Stack: At the beginning of combat on your turn, you may target player draws a card and loses 1 life. (Targeting: Caden) Caden loses 1 life. Target player puts a +1/+1 counter on each creature they control. (Targeting: Liam) [Phase: Caden]
+Life: Life: Caden 31 > 30
+Add To Stack: Caden triggered Shadrix Silverquill
+Phase: Caden's Beginning of Combat Step
+Phase: Caden's Main phase, precombat
+Phase: Caden's Draw step
+Resolve Stack: Gravespawn Sovereign (2) - Return Shadrix Silverquill (253) from the graveyard to the battlefield under your control.
+Add To Stack: Caden activated Gravespawn Sovereign targeting [Shadrix Silverquill (253)]
+Phase: Caden's Upkeep step
+Phase: Caden's Untap step
+Turn: Turn 49 (Caden)
+Phase: Liam's Cleanup step
+Resolve Stack: At the beginning of your end step, each opponent loses X life and you gain X life, where X is the number of Auras you control. [Phase: Liam]
+Life: Life: Liam 11 > 13
+Life: Life: Caden 33 > 31
+Add To Stack: Liam triggered Eriette of the Charmed Apple
+Phase: Liam's End step
+Resolve Stack: Eriette of the Charmed Apple - Creature 2 / 4
+Add To Stack: Liam cast Eriette of the Charmed Apple
+Mana: Fetid Heath (220) - {T}: Add {C}.
+Mana: Eclipsed Steppe (249) - {T}: Add {B}.
+Mana: Umbral Expanse (281) - {T}: Add {W}.
+Resolve Stack: Tomik, Wielder of Law - Creature 2 / 4
+Add To Stack: Liam cast Tomik, Wielder of Law
+Mana: Shineshadow Snarl (225) - {T}: Add {W} or {B}.
+Mana: Swamp (285) - {T}: Add {B}.
+Mana: Plains (236) - {T}: Add {W}.
+Phase: Liam's Main phase, postcombat
+Phase: Liam's End of Combat Step
+Life: Life: Caden 38 > 33
+Damage: Herald of Amity (245) deals 5 combat damage to Caden.
+Phase: Liam's Combat Damage Step
+Phase: Liam's First Strike Damage Step
+Combat: Caden didn't block Herald of Amity (245).
+Phase: Liam's Declare Blockers Step
+Resolve Stack: Whenever enchanted creature attacks, you draw a card and lose 1 life. [Attacker: Herald of Amity (245)]
+Life: Life: Liam 12 > 11
+Resolve Stack: Whenever this creature attacks, it gets +X/+X until end of turn, where X is the number of Auras you control. [Attacker: Herald of Amity (245)]
+Add To Stack: Liam triggered Herald of Amity
+Add To Stack: Liam triggered Coercive Impetus
+Combat: Liam assigned Herald of Amity (245) to attack Caden.
+Phase: Liam's Declare Attackers Step
+Phase: Liam's Beginning of Combat Step
+Resolve Stack: Terramorphic Expanse (251) - Liam searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.
+Add To Stack: Liam activated Terramorphic Expanse
+Zone Change: Terramorphic Expanse (251) was put into Graveyard from Battlefield.
+Land: Liam played Terramorphic Expanse (251)
+Phase: Liam's Main phase, precombat
+Phase: Liam's Draw step
+Phase: Liam's Upkeep step
+Phase: Liam's Untap step
+Turn: Turn 48 (Liam)
+Phase: Caden's Cleanup step
+Phase: Caden's End step
+Phase: Caden's Main phase, postcombat
+Phase: Caden's End of Combat Step
+Life: Life: Liam 18 > 12
+Damage: Lotleth Giant (47) deals 6 combat damage to Liam.
+Phase: Caden's Combat Damage Step
+Phase: Caden's First Strike Damage Step
+Resolve Stack: Fracture (243) - Destroy Open the Graves (68).
+Zone Change: Open the Graves (68) was put into Graveyard from Battlefield.
+Add To Stack: Liam cast Fracture targeting [Open the Graves (68)]
+Mana: Swamp (286) - {T}: Add {B}.
+Mana: Plains (233) - {T}: Add {W}.
+Combat: Liam didn't block Lotleth Giant (47).
+Phase: Caden's Declare Blockers Step
+Combat: Caden assigned Lotleth Giant (47) to attack Liam.
+Mana: Jwar Isle Refuge (45) - {T}: Add {U} or {B}.
+Mana: Island (20) - {T}: Add {U}.
+Phase: Caden's Declare Attackers Step
+Phase: Caden's Beginning of Combat Step
+Resolve Stack: Whenever a nontoken creature an opponent controls dies, create a tapped 2/2 black Zombie creature token. [Zone Changer: Hateful Eidolon (276)]
+Resol
+
